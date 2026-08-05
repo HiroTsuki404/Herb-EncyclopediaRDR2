@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Ensiklopedia Herbal Wild County — Panduan lengkap tanaman dan herbal di Red Dead Redemption 2 Roleplay Server. Temukan lokasi, kegunaan, dan identifikasi tanaman in-game.">
+  <meta name="keywords"
+    content="RDR2, Red Dead Redemption 2, herbs, herbal, encyclopedia, Wild County, roleplay, tanaman, ensiklopedia">
+  <meta name="author" content="Alan Pedersson — Wild County RP">
+  <title>Wild County — Ensiklopedia Herbal RDR2</title>
+  <link rel="icon" href="Logo/county.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ========== SPLASH SCREEN ========== -->
+  <div class="splash-screen" id="splash-screen">
+    <img src="Logo/county.png" alt="Wild County" class="splash-logo">
+    <p class="splash-welcome" id="splash-welcome">Selamat Datang di</p>
+    <h1 class="splash-title">WILD COUNTY</h1>
+    <p class="splash-subtitle">★ EST. 2025 ★</p>
+    <div class="splash-divider">
+      <span>★</span>
+    </div>
+    <p class="splash-enter" id="splash-enter">— Klik untuk masuk —</p>
+  </div>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header">
+    <div class="header-logo">
+      <img src="Logo/WC.png" alt="Wild County Logo">
+    </div>
+    <h1 class="header-title" id="header-title">Ensiklopedia Herbal</h1>
+    <div class="western-divider">
+      <span class="western-star">★</span>
+    </div>
+    <p class="header-subtitle" id="header-subtitle">Panduan Lengkap Tanaman & Herbal di Wild County</p>
+  </header>
+
+  <!-- ========== CONTROLS ========== -->
+  <nav class="controls">
+    <div class="controls-inner">
+      <div class="search-wrapper">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="search-input" class="search-input" placeholder="Cari tanaman berdasarkan nama..."
+          autocomplete="off">
+      </div>
+      <div class="filter-group">
+        <button class="filter-btn active" data-filter="all">Semua</button>
+        <button class="filter-btn" data-filter="herb">Herbal</button>
+        <button class="filter-btn" data-filter="mushroom">Jamur</button>
+        <button class="filter-btn" data-filter="berry">Beri</button>
+        <button class="filter-btn" data-filter="flower">Bunga</button>
+        <button class="lang-btn" id="lang-btn" title="Switch Language">
+          <span class="lang-icon">🌐</span>
+          <span id="lang-btn-text">EN</span>
+        </button>
+      </div>
+      <p class="herb-count" id="herb-count">Menampilkan <span>39</span> dari <span>39</span> tanaman</p>
+    </div>
+  </nav>
+
+  <!-- ========== MAIN GRID ========== -->
+  <main class="main-content">
+    <div class="herb-grid" id="herb-grid">
+      <!-- Cards rendered by JavaScript -->
+    </div>
+  </main>
+
+  <!-- ========== AUTHOR SECTION ========== -->
+  <section class="author-section">
+    <div class="western-divider">
+      <span class="western-star">★</span>
+    </div>
+    <div class="author-card" style="margin-top: 20px;">
+      <img src="Alan Pedersson.png" alt="Alan Pedersson" class="author-image">
+      <div class="author-info">
+        <p class="author-label" id="author-label">Ditulis oleh</p>
+        <h3 class="author-name">Alan Pedersson</h3>
+        <p class="author-bio" id="author-bio">Seorang yang berasal dari Norwegia yang dan telah berpetualang menjelajahi
+          seluruh penjuru Wild County untuk mendokumentasikan setiap tanaman herbal yang dapat ditemukan di alam liar.
+          Buku ini adalah hasil dari perjalanan dan penelitian di lapangan.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MODAL ========== -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal">
+      <button class="modal-close" id="modal-close" aria-label="Close modal">✕</button>
+      <div class="modal-image-wrapper">
+        <img id="modal-image" src="" alt="">
+      </div>
+      <div class="modal-body">
+        <span class="modal-badge" id="modal-badge"></span>
+        <h2 class="modal-name" id="modal-name"></h2>
+
+        <div class="modal-section">
+          <h3 class="modal-section-title" id="desc-label">Deskripsi</h3>
+          <p id="modal-desc"></p>
+        </div>
+
+        <div class="modal-info-grid">
+          <div class="modal-info-item">
+            <div class="modal-info-label" id="location-label">Lokasi</div>
+            <div class="modal-info-value" id="modal-location"></div>
+          </div>
+          <div class="modal-info-item">
+            <div class="modal-info-label" id="use-label">Kegunaan</div>
+            <div class="modal-info-value" id="modal-use"></div>
+          </div>
+        </div>
+
+        <div class="modal-warning" id="modal-warning" style="display: none;">
+          <span class="modal-warning-icon">⚠️</span>
+          <div>
+            <strong id="warning-label">Peringatan</strong>
+            <p id="modal-warning-text"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="western-divider">
+      <span class="western-star">★</span>
+    </div>
+    <p id="footer-text" style="margin-top: 12px;">Dibuat untuk komunitas <span class="footer-brand">Wild County</span>
+    </p>
+    <p id="footer-sub" style="margin-top: 6px; font-size: 0.75rem;">Semua gambar tanaman adalah screenshot in-game dari
+      Red Dead Redemption 2.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
